@@ -9,3 +9,5 @@ curl -O https://raw.githubusercontent.com/td-code/asd-turtlebot4-base/refs/heads
 ```
 
 Once you push this to main, github actions will be triggered automatically. The tag of the new image will be ``tdcode/asd-turtlebot4-docker:latest``.
+
+Since the docker image uses a lot of space, consider deleting the old stuff.
